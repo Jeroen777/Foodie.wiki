@@ -1,7 +1,7 @@
-# Hash the passwords you store in the database
+## Hash the passwords you store in the database
 
-# Topic 2
+## Topic 2
 
-# Topic 3
+## Topic 3
 
 ### Bronvermelding
