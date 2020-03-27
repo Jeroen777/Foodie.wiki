@@ -1,7 +1,8 @@
 # Onderwerp
 
 * [Home](https://github.com/Jeroen777/Foodie/wiki)
-* [Communicatie](https://github.com/Jeroen777/Foodie/wiki/Use-Helmet-to-set-HTTP-headers)
+* [Communicatie](https://github.com/Jeroen777/Foodie/wiki/Communicatie)
+* [Code standaarden](https://github.com/Jeroen777/Foodie/wiki/Communicatie)
 
 
 # Topic onderzoek
