@@ -20,11 +20,6 @@ The attacker could then either steal the cleartext password from the user throug
 
 A brute-force attack is largely inefficient because the execution of hash functions can be configured to be rather long. This hashing speed bump will be explained in more detail later. Does the attacker have any other options?
 
-
-## Topic 2
-
-## Topic 3
-
 ### Bronvermelding
 
 Hash the passwords you store in the database
