@@ -17,6 +17,26 @@ https://glitch.com/
 
 ## Heroku
 
+Wat is Heroku? Heroku is een container-based cloud platform. Developers gebruiken Heroku om moderne apps te deployen, managen and scale.
+
+Heroku word volledig beheerd, waardoor developers zich volledig kunnen focussen op hun product zodat je geen tijd kwijt bent aan het beheren van de server.
+
+
+<img width="278" alt="Screenshot 2020-03-27 at 13 51 42" src="https://user-images.githubusercontent.com/60734114/77757823-31899f80-7032-11ea-8cce-0adb562de77f.png">  
+
+The Heroku platform provides a set of capabilities that deliver higher-order value. With Heroku, there is no need to learn about server configuration, network management, or tuning the latest version of a database. Heroku removes obstacles so developers can focus on what they do best: building great apps.
+
+
+<img width="236" alt="Screenshot 2020-03-27 at 13 51 46" src="https://user-images.githubusercontent.com/60734114/77757824-32223600-7032-11ea-9ac4-363ecd45dc1c.png"> 
+
+Every detail of the Heroku experience, from capabilities to tools to workflows, is thoughtfully designed to delight developers and maximize productivity.
+
+
+<img width="259" alt="Screenshot 2020-03-27 at 13 51 50" src="https://user-images.githubusercontent.com/60734114/77757828-32bacc80-7032-11ea-9af1-5781b722fd7f.png"> 
+
+Whether developers want to experiment with new ideas or deploy business-critical apps, Heroku helps make app development more than just a job—we make using our platform a rewarding experience, one that gives developers the freedom to stay focused and produce their best work.
+
+
 ## Keuze
 
 ## Hoe te gebruiken
