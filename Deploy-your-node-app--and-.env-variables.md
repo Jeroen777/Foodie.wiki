@@ -6,6 +6,7 @@ Op dit moment gebruikte we altijd Express/Node om een server te local in de brow
 * Make a few changes to your project settings.
 * Set up a production-level infrastructure for serving your website.
 
+Twee van die services willen we vergelijken om zo de beste kunnen kiezen. We gaan kijken naar Glitch en Heroku, wat hebben de services te bieden en hoe werkt het.
 
 ## Glitch
 https://glitch.com/
