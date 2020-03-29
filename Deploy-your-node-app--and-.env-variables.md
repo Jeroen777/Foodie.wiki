@@ -37,6 +37,20 @@ Every detail of the Heroku experience, from capabilities to tools to workflows, 
 
 Whether developers want to experiment with new ideas or deploy business-critical apps, Heroku helps make app development more than just a job—we make using our platform a rewarding experience, one that gives developers the freedom to stay focused and produce their best work.
 
+### Heroku dashboard
+De Heroku dashboard is overzichtelijk en clean waardoor alles makkelijk te vinden is.
+
+<img width="1621" alt="Screenshot 2020-03-29 at 20 38 00" src="https://user-images.githubusercontent.com/60734114/77857392-5f6f0f80-71fd-11ea-8201-7104127ea862.png">
+
+
+### Deployen
+Je hebt verschillende manieren om met Heroku te deployen. Daarnaast ook handig te gebruiken met Github wat het zeker makkelijker kan maken met het project.
+
+<img width="344" alt="Screenshot 2020-03-29 at 20 38 40" src="https://user-images.githubusercontent.com/60734114/77857395-639b2d00-71fd-11ea-8bb9-233f62ebf378.png">
+
+### Conclusie
+Heroku heeft een overzichtelijk dashboard waardoor dit makkelijker in gebruik is. Daarnaast is het verbinden met Heroku niet een hele grote uitdaging. Het is fijn dat Heroku zich focust op de designers zodat je weinig tijd kwijt bent met het beheren van zo'n server. Er wordt erg veel gebruik gemaakt van Heroku waardoor je een een grotere groep hebt waar je eventuele vragen kan stellen, of waar mensen al oplossingen hebben voor je problemen.
+
 
 ## Keuze
 
