@@ -13,6 +13,14 @@ https://glitch.com/
 
 <img width="251" alt="Screenshot 2020-03-27 at 09 38 10" src="https://user-images.githubusercontent.com/60734114/77737687-c4184780-700e-11ea-90e0-6c9ebccf9b2d.png">
 
+### Beginner
+Als beginner is glitch erg behulpzaam, je krijgt veel uitleg aan het begin hoe je bepaalde dingen moet doen.
+
+<img width="1248" alt="Screenshot 2020-03-29 at 20 55 28" src="https://user-images.githubusercontent.com/60734114/77857997-1e78fa00-7201-11ea-9564-6a1f0c03d5a0.png">
+
+Ook is het ophalen van je github erg makkelijk met een paar knoppen heb je jou website eigenlijk al online staan. Je kan binnen Glitch al je bestanden zien en aanpassen. Het is ook mogelijk om je link daarna direct te delen met anderen mensen die de website willen bekijken. Daarnaast is het ook mogelijk om mensen uit te nodigen om eventueel mee te helpen met je code.
+
+<img width="1623" alt="Screenshot 2020-03-29 at 21 05 49" src="https://user-images.githubusercontent.com/60734114/77857999-2042bd80-7201-11ea-8be6-4d181f78172c.png">
 
 
 
