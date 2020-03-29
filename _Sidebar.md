@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/Jeroen777/Foodie/wiki)
 * [Communicatie](https://github.com/Jeroen777/Foodie/wiki/Communicatie)
-* [Code standaarden](https://github.com/Jeroen777/Foodie/wiki/Communicatie)
+* [Code standaarden](https://github.com/Jeroen777/Foodie/wiki/Code-standaarden)
 
 
 # Topic onderzoek
