@@ -6,3 +6,5 @@ Met zoom is het toch iets gemakkelijker om met elkaar te praten over evt problem
 
 ## Trello
 Met Trello houden we de planning bij wie wat gaat doen. Ook hebben we zo een goed overzicht van elkaar wie waarmee bezig is en wat er iemand nog moet doen.
+
+![screencapture-trello-b-04OMlWop-project-tech-2020-04-08-21_27_47](https://user-images.githubusercontent.com/60734114/78825265-f26b2f00-79df-11ea-8490-230b51277274.png)
