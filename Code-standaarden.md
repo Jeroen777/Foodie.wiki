@@ -6,7 +6,15 @@
 
 # JS
 Enkele quotes
-Niet eindigen ;
+``` javascript
+Hoe wel 
+const slug = require("slug")
+
+Hoe niet 
+const slug = require("slug")
+```
+
+Niet eindigen met ;
 ``` javascript
 Hoe wel 
 const express = require('express')
@@ -14,8 +22,6 @@ const express = require('express')
 Hoe niet 
 const express = require('express');
 ```
-We willen alle routes op
-
 We gebruiken de express chain om zo alles overzichtelijk bij elkaar te houden.
 
 ``` javascript
@@ -25,6 +31,7 @@ express()
   .set('view engine', 'ejs')
   .set('views', 'view')
 ```
+We willen alle routes opsplitsen om zo de server.js overzichtelijk te houden.
 
 
 ## Database
