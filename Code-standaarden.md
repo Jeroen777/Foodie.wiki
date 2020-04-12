@@ -1,10 +1,3 @@
-# HTML
-...
-
-# CSS
-...
-
-# JS
 Enkele quotes
 ``` javascript
 Hoe wel 
@@ -33,7 +26,12 @@ express()
 ```
 We willen alle routes opsplitsen om zo de server.js overzichtelijk te houden.
 
-
+We geven iedere functie een naam
+``` javascript
+function showMatches(req, res) {
+  res.render('matches.ejs', {data: deMatches})
+}
+```
 ## Database
 Voor de database maken we gebruik van MongoDB.
 
