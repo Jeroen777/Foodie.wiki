@@ -15,7 +15,8 @@ EJS is a simple templating language that lets you generate HTML markup
 with plain JavaScript. No religiousness about how to organize things.  
 No reinvention of iteration and control-flow. It's just plain JavaScript.
 
-### slug
+### [Slug](https://www.npmjs.com/package/slug)
+Slugifies strings, even when they contain Unicode. Make strings URL-safe.
 
 ### find
 
