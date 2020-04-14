@@ -25,8 +25,11 @@ git pull origin <branch naam>
 ```
 
 ### Issues
-Zodra we 
-
-### Mergen
+We gebruikte issues om bepaalde taken te verwerken en te reviewen. De issues combineerde we soms met pull requests.
 
 ### Pull request
+Met de pull request wilde we de huidige code verwerken in de Development-branch. We gebruiken de Development-branch om zo eerst de code volledig te kunnen testen voordat het naar de master branch gepusht word.
+
+### Mergen
+Voordat we code met elkaar mergen, keken we eerst naar de code van elkaar. Vaak kwamen we op dit punt er ook achter dat sommige dingen conflicten met elkaar hadden.
+
