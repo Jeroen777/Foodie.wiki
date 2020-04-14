@@ -1,7 +1,7 @@
 ## Whatsapp
 Op whatsapp bespreken we samen wanneer we afspreken om iets te gaan doen. Evt vragen kunnen we hier ook met elkaar bespreken.
 
-## Zoom
+## Zoom 
 Met zoom is het toch iets gemakkelijker om met elkaar te praten over evt problemen. Ook om samen te bedenken hoe we iets aan gaan pakken is via Zoom erg handig.
 
 ## Trello
