@@ -3,7 +3,7 @@
 * [Home](https://github.com/Jeroen777/Foodie/wiki)
 * [Communicatie](https://github.com/Jeroen777/Foodie/wiki/Communicatie)
 * [Code standaarden](https://github.com/Jeroen777/Foodie/wiki/Code-standaarden)
-* [NPM packages](https://github.com/Jeroen777/Foodie/wiki/Code-standaarden)
+* [NPM packages](https://github.com/Jeroen777/Foodie/wiki/NPM-Packages)
 * [Linter](https://github.com/Jeroen777/Foodie/wiki/Code-standaarden)
 * [Github workflow](https://github.com/Jeroen777/Foodie/wiki/Code-standaarden)
 
