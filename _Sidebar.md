@@ -4,7 +4,7 @@
 * [Communicatie](https://github.com/Jeroen777/Foodie/wiki/Communicatie)
 * [Code standaarden](https://github.com/Jeroen777/Foodie/wiki/Code-standaarden)
 * [NPM packages](https://github.com/Jeroen777/Foodie/wiki/NPM-Packages)
-* [Linter](https://github.com/Jeroen777/Foodie/wiki/Code-standaarden)
+* [Linter](https://github.com/Jeroen777/Foodie/wiki/Linter)
 * [Github](https://github.com/Jeroen777/Foodie/wiki/Github)
 
 
