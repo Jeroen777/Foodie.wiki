@@ -32,6 +32,9 @@ function showMatches(req, res) {
   res.render('matches.ejs', {data: deMatches})
 }
 ```
+ESLint
+
+
 ## Database
 Voor de database maken we gebruik van MongoDB.
 
