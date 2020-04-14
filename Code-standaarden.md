@@ -36,10 +36,14 @@ ESLint
 
 
 ## Database
-Voor de database maken we gebruik van MongoDB.
+Voor de database maken we gebruik van MongoDB. We weergeven de data vervolgens 
+
+![Screenshot_2020-04-14_at_21 55 10](https://user-images.githubusercontent.com/60734114/79268287-d01f5880-7e9a-11ea-8840-a91d552cfec5.png)
+
 
 ## templating engine
-We maken gebruik van de EJS templating engine.
+We maken gebruik van de EJS templating engine. Waardoor we javascript en html in een bestand kunnen combineren.
 
+<img width="516" alt="Screenshot 2020-04-14 at 22 00 42" src="https://user-images.githubusercontent.com/60734114/79268755-93a02c80-7e9b-11ea-961e-c83827024085.png">
 
 
