@@ -18,6 +18,11 @@ No reinvention of iteration and control-flow. It's just plain JavaScript.
 ### [Slug](https://www.npmjs.com/package/slug)
 Slugifies strings, even when they contain Unicode. Make strings URL-safe.
 
-### find
+### [Array-find](https://www.npmjs.com/package/array-find)
+Find array elements. Executes a callback for each element, returns the   
+first element for which its callback returns a truthy value.
 
-### dotenv
+### [dotenv](https://www.npmjs.com/package/dotenv)
+Dotenv is a zero-dependency module that loads environment variables   
+from a .env file into process.env. Storing configuration in the environment   
+separate from code is based on The Twelve-Factor App methodology.
