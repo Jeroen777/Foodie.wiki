@@ -36,7 +36,7 @@ ESLint
 
 
 ## Database
-Voor de database maken we gebruik van MongoDB. We weergeven de data vervolgens 
+Voor de database maken we gebruik van MongoDB. Met Compass kunnen we de ingevoerde data zien.
 
 ![Screenshot_2020-04-14_at_21 55 10](https://user-images.githubusercontent.com/60734114/79268287-d01f5880-7e9a-11ea-8840-a91d552cfec5.png)
 
